@@ -1,12 +1,3 @@
-<!--
-GitHub Profile README
-Before publishing:
-1. Replace YOUR_GITHUB_USERNAME in the repository URL, stats cards, and social links.
-2. Replace each project placeholder with a real project name, description, and repository URL.
-3. Add your real LinkedIn, email, or other contact URL if you want to share it.
-4. Remove technologies from the icon row if you do not use or plan to explore them.
--->
-
 <div align="center">
 
 # Hi, I'm Prataya Ghosh 👋
@@ -40,13 +31,11 @@ These icons are a starting point, not a claim of expertise. Update the list to m
 
 <div align="center">
 
-[![Technologies](https://skillicons.dev/icons?i=python,c,cpp,react,nodejs,js,mongodb,firebase,vercel,numpy,pandas,js,html,css,git,github,vscode&theme=dark)](https://skillicons.dev)
+[![Technologies](https://skillicons.dev/icons?i=python,c,cpp,react,nodejs,js,mongodb,firebase,vercel,js,html,css,git,github,vscode&theme=dark)](https://skillicons.dev)
 
 </div>
 
 ## Selected projects
-
-> Replace these examples with your real projects. Update each link and description, or remove a card until you have a project to feature.
 
 ### Project One · `[Birthday_Website]`
 
