@@ -31,7 +31,7 @@ These icons are a starting point, not a claim of expertise. Update the list to m
 
 <div align="center">
 
-[![Technologies](https://skillicons.dev/icons?i=python,c,cpp,react,nodejs,js,mongodb,firebase,vercel,js,html,css,git,github,vscode&theme=dark)](https://skillicons.dev)
+[![Technologies](https://skillicons.dev/icons?i=python,c,cpp,react,nodejs,js,mongodb,firebase,vercel,js,html,css,git,github,vscode,googlecolab&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -39,19 +39,19 @@ These icons are a starting point, not a claim of expertise. Update the list to m
 
 ### Project One · `[Birthday_Website]`
 
-`[Built **my-birthday**, a handcrafted birthday experience using React. I learned to break a multi-page experience into reusable components, create interactive navigation, and bring the design to life with CSS animations. I also worked with the Web Audio API, HTML audio, and `canvas-confetti` to add sound and celebration effects. This project helped me practice turning a personal idea into a polished, interactive website.]`
+Built **my-birthday**, a handcrafted birthday experience using React. I learned to break a multi-page experience into reusable components, create interactive navigation, and bring the design to life with CSS animations. I also worked with the Web Audio API, HTML audio, and `canvas-confetti` to add sound and celebration effects. This project helped me practice turning a personal idea into a polished, interactive website.
 
 [View repository](https://github.com/prataya22/Birthday_Website)
 
 ### Project Two · `[Queue_jump]`
 
-`[Built **Queue-Jump**, a crowdsourced wait-time tracker for college campuses and tech fests using React and Vite. I learned to design a responsive, mobile-installable web app and build features for reporting wait times, spotting potential crowd surges, and rewarding community contributions. I also explored Framer Motion for animation, the Vite PWA plugin, and Recharts for crowd trend analytics.]`
+Built **Queue-Jump**, a crowdsourced wait-time tracker for college campuses and tech fests using React and Vite. I learned to design a responsive, mobile-installable web app and build features for reporting wait times, spotting potential crowd surges, and rewarding community contributions. I also explored Framer Motion for animation, the Vite PWA plugin, and Recharts for crowd trend analytics.
 
 [View repository](https://github.com/prataya22/Queue-jump)
 
 ### Project Three · `[Get-Me-A-Chai]`
 
-`[Built **Get Me a Chai**, a creator-support platform where fans can send donations and messages. I learned to build full-stack features with Next.js, React, and TypeScript; connect MongoDB with Mongoose; add GitHub sign-in with NextAuth; and integrate Razorpay payments with server-side amount and signature verification. I also practiced building creator profiles, a protected dashboard, and payment tracking.]`
+Built **Get Me a Chai**, a creator-support platform where fans can send donations and messages. I learned to build full-stack features with Next.js, React, and TypeScript; connect MongoDB with Mongoose; add GitHub sign-in with NextAuth; and integrate Razorpay payments with server-side amount and signature verification. I also practiced building creator profiles, a protected dashboard, and payment tracking.
 
 [View repository](https://github.com/prataya22/Get-Me-A-Chai)
 
@@ -77,8 +77,8 @@ When I’m not coding, I’m usually exploring something new, learning a topic t
 ## Find me
 
 - GitHub: [prataya22](https://github.com/prataya22)
-- LinkedIn: `[https://www.linkedin.com/in/prataya-ghosh-182155358/]`
-- Email: `[prataya5001@gmail.com]`
+- LinkedIn: https://www.linkedin.com/in/prataya-ghosh-182155358/
+- Email: prataya5001@gmail.com
 
 ---
 
