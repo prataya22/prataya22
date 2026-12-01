@@ -27,14 +27,12 @@ I enjoy exploring new ideas, learning by doing, and turning what I learn into sm
 
 ## Tech I’m exploring
 
-These icons are a starting point, not a claim of expertise. Update the list to match the technologies you actually use.
 
 <div align="center">
 
 [![Technologies](https://skillicons.dev/icons?i=python,c,cpp,react,nodejs,js,mongodb,firebase,vercel,js,html,css,git,github,vscode,googlecolab&theme=dark)](https://skillicons.dev)
 
 </div>
-
 ## Selected projects
 
 ### Project One · Birthday_Website
