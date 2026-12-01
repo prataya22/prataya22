@@ -33,6 +33,7 @@ I enjoy exploring new ideas, learning by doing, and turning what I learn into sm
 [![Technologies](https://skillicons.dev/icons?i=python,c,cpp,react,nodejs,js,mongodb,firebase,vercel,js,html,css,git,github,vscode,googlecolab&theme=dark)](https://skillicons.dev)
 
 </div>
+
 ## Selected projects
 
 ### Project One · Birthday_Website
