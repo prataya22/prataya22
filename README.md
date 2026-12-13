@@ -76,7 +76,7 @@ When I’m not coding, I’m usually exploring something new, learning a topic t
 ## Find me
 
 - GitHub: [prataya22](https://github.com/prataya22)
-- LinkedIn: https://www.linkedin.com/in/prataya-ghosh-182155358/
+- LinkedIn: https://www.linkedin.com/in/pratayaghosh
 - Email: prataya5001@gmail.com
 
 ---
